@@ -43,7 +43,8 @@ const SCAN_HINTS = [
   "cross-checking vendor SOC 2 evidence",
   "scoring likelihood × impact",
   "flagging critical gaps",
-  "aligning to the Murdoch RMF matrix",
+  // the online demo is scored against a placeholder institution, so it names none
+  DEMO_MODE ? "aligning to the RMF matrix" : "aligning to the Murdoch RMF matrix",
 ];
 
 // the report phase emits no per-item progress, so these steps advance on a timer as a lightweight indicator
@@ -501,6 +502,8 @@ export function AnalysisPage({ navigate, sessionId, setSessionId }) {
       if (s === "resolving") {
         // h6: resolving is the "generating report" state — show the generating loader
         setStatusLabel("Generating report…");
+        // drop the scan's control count so the report screen doesn't show it, keep a report-phase clock
+        setProgress((prev) => status.progress ?? (prev?.total ? null : prev));
         setPollStatus("generating");
         return;
       }
@@ -650,6 +653,7 @@ export function AnalysisPage({ navigate, sessionId, setSessionId }) {
     const targetId = sessionId;
     setPollStatus("generating");
     setStatusLabel("Generating report…");
+    setProgress({ elapsed: 0 });
     setReportSlow(false);
     try {
       await api.generateReport(targetId);

@@ -144,6 +144,10 @@ export function createDemoApi(ApiError) {
           elapsed: Math.floor(elapsed / 1000),
         };
       }
+      if (s.status === "resolving") {
+        // report phase: no control count, just its own clock
+        out.progress = { elapsed: Math.floor((Date.now() - s.resolving_ms) / 1000) };
+      }
       return out;
     }),
 

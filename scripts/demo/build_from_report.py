@@ -8,7 +8,8 @@ come from the sample workbook itself.
 
 That report predates the current risk schema and does not store the model's follow-up
 questions, so each follow-up uses Sedona's own no-model wording from
-BACKEND/followup.py. To replace all of this with a fresh run, see export_session.py.
+BACKEND/followup.py. University and policy names are swapped for neutral ones by
+neutral.py. To replace all of this with a fresh run, see export_session.py.
 
 Usage (needs pdfplumber and openpyxl):
     python3 scripts/demo/build_from_report.py
@@ -20,6 +21,8 @@ from pathlib import Path
 
 import openpyxl
 import pdfplumber
+
+from neutral import check_json, clean_json
 
 ROOT = Path(__file__).resolve().parents[2]
 REPORT = ROOT / "BACKEND" / "RiskAssessment_Acme_Cloud_Services.pdf"
@@ -177,6 +180,11 @@ def main():
         "reports": {"pdf": "RiskAssessment_Acme_Cloud_Services.pdf",
                     "pptx": "RiskBriefing_Acme_Cloud_Services.pptx"},
     }
+    # the run was scored against a real university's policies: swap its names out first
+    payload = clean_json(payload)
+    left = check_json(payload)
+    if left:
+        sys.exit(f"names still in the demo data: {left}")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n")
     print(f"wrote {OUT.relative_to(ROOT)}: {len(controls)} controls, "

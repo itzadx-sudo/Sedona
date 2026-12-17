@@ -11,6 +11,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { FIELD_SHELL, Input } from "@/components/ui/input";
 import { api } from "@/lib/api";
+import { DEMO_MODE } from "@/lib/demo";
 import { Field } from "@/lib/livingField";
 
 // every field on this screen carries a leading icon, so they all need the icon gutter
@@ -122,7 +123,7 @@ export function LoginPage({ onAuthenticated }) {
                 Sedona risk console
               </div>
               <div className="mt-[3px] font-mono text-[9.5px] uppercase tracking-[0.18em] text-ink-faint">
-                Murdoch University
+                {DEMO_MODE ? "Online demo" : "Murdoch University"}
               </div>
             </div>
           </div>
@@ -131,7 +132,9 @@ export function LoginPage({ onAuthenticated }) {
           </h1>
           <p className="relative mt-1.5 text-[12.5px] leading-[1.6] text-ink-dim">
             {mode === "signin"
-              ? "Use your locally managed Murdoch assessment account."
+              ? DEMO_MODE
+                ? "Use your locally managed assessment account."
+                : "Use your locally managed Murdoch assessment account."
               : "Create a local viewer account. An administrator can grant assessor access."}
           </p>
         </div>

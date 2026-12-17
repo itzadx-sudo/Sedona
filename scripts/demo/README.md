@@ -39,6 +39,26 @@ That report doesn't hold the model's follow-up questions, so the gap analysis
 uses the app's own no-model wording for them, and the results carry the older
 risk schema note.
 
+## Neutral names
+
+The sample run was scored against a real university's internal policies, and the
+sample HECVAT is a real vendor's, renamed to "Acme Cloud Services". Before anything
+goes into `public/demo`, `neutral.py` swaps the university for "Sample University",
+its policy files and quoted clauses for generic policy titles, and the report's
+"internal confidential" marking for "demo sample". The vendor's own free-text
+answers never leave the workbook: only Yes/No answers are kept.
+
+`build_demo_reports.py` lays the PDF out again from the original report's numbers
+and findings table, since a PDF's text can't be edited in place, and cleans the
+slides. Run it after `build_from_report.py`:
+
+```bash
+python3 scripts/demo/build_from_report.py
+python3 scripts/demo/build_demo_reports.py
+```
+
+Both stop with an error if a name they look for is still there.
+
 To replace it with a fresh run that has the model's own follow-up questions, do
 a full run of the sample in the app on your laptop (name the service
 "Acme Cloud Services"), then from the repo root:
@@ -47,4 +67,6 @@ a full run of the sample in the app on your laptop (name the service
 python3 scripts/demo/export_session.py --session <session id> --user <username>
 ```
 
-The session id is the part after `#/results/` in the address bar.
+The session id is the part after `#/results/` in the address bar. The export
+cleans the data and slides the same way and prints the command that rebuilds
+the PDF.

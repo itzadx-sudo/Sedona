@@ -26,6 +26,8 @@ import sys
 import urllib.error
 import urllib.request
 
+from neutral import check_json, clean_json, clean_pptx
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT_DIR = os.path.join(ROOT, "FRONTEND", "public", "demo")
 
@@ -113,6 +115,17 @@ def main():
         "results": results,
         "reports": reports,
     }
+    # the run is scored against the institution's own policies: swap their names out before it goes public
+    sample = clean_json(sample)
+    left = check_json(sample, allow=tuple(reports.values()))
+    if left:
+        print(f"Check the demo data by hand, these are still in it: {left}")
+    deck_left = clean_pptx(os.path.join(OUT_DIR, reports["pptx"]))
+    if deck_left:
+        print(f"Check the slides by hand, these are still in them: {deck_left}")
+    print("The PDF still carries the institution's names. Rebuild it neutrally with:\n"
+          f"  python3 scripts/demo/build_demo_reports.py --pdf FRONTEND/public/demo/{reports['pdf']} "
+          f"--pptx FRONTEND/public/demo/{reports['pptx']}")
     out = os.path.join(OUT_DIR, "sample-assessment.json")
     with open(out, "w", encoding="utf-8") as f:
         json.dump(sample, f, indent=1, ensure_ascii=False)
