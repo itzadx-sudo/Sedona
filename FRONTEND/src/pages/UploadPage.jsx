@@ -21,6 +21,7 @@ import { PageHeader, PageShell } from "@/components/PageHeader";
 import { cn } from "@/lib/utils";
 import { api } from "@/lib/api";
 import { Field } from "@/lib/livingField";
+import { DEMO_MODE, DEMO_SAMPLE } from "@/lib/demo";
 
 
 // starting a new upload while one of these is active spawns a second run and detaches this one, hence the confirm dialog
@@ -30,10 +31,22 @@ const IN_PROGRESS = new Set([
   "queued", "assessing", "awaiting_followup", "ready_for_report", "resolving", "paused",
 ]);
 
+// the online demo starts with the sample HECVAT staged; it's the only file it can run
+const DEMO_FILE = DEMO_MODE ? { name: DEMO_SAMPLE.fileName, demoSample: true } : null;
+const DEMO_FEED = DEMO_MODE
+  ? [{
+      name: DEMO_SAMPLE.fileName,
+      role: "Sample HECVAT",
+      status: "ready",
+      icon: IconFileSpreadsheet,
+      tone: "bg-[var(--gold-pale)] text-gold",
+    }]
+  : [];
+
 export function UploadPage({ navigate, setSessionId, sessionId, sessionStatus }) {
-  const [service, setService] = useState("");
-  const [hecvatFile, setHecvatFile] = useState(null);
-  const [feedItems, setFeedItems] = useState([]);
+  const [service, setService] = useState(DEMO_MODE ? DEMO_SAMPLE.serviceName : "");
+  const [hecvatFile, setHecvatFile] = useState(DEMO_FILE);
+  const [feedItems, setFeedItems] = useState(DEMO_FEED);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [confirmOpen, setConfirmOpen] = useState(false); // shown when starting fresh would background an in-progress run
@@ -41,7 +54,8 @@ export function UploadPage({ navigate, setSessionId, sessionId, sessionStatus })
   const [existingNames, setExistingNames] = useState([]); // lowercased names of existing sessions, for the dup check
   const [dragging, setDragging] = useState(false);
 
-  const hasActiveRun = Boolean(sessionId) && IN_PROGRESS.has(sessionStatus);
+  // the demo keeps one session, so starting again simply replaces it
+  const hasActiveRun = !DEMO_MODE && Boolean(sessionId) && IN_PROGRESS.has(sessionStatus);
 
   const hecvatInputRef = useRef(null);
   // h7: track whether we're still on this page so a slow upload can't navigate for us after we've left
@@ -63,7 +77,7 @@ export function UploadPage({ navigate, setSessionId, sessionId, sessionStatus })
 
   // shared by the picker and the dropzone; nothing uploads until start analysis
   function pickHecvat(file) {
-    if (!file) return;
+    if (!file || DEMO_MODE) return;
     const ext = file.name.slice(file.name.lastIndexOf(".")).toLowerCase();
     if (!ACCEPTED_HECVAT_EXTS.includes(ext)) {
       setError(`${file.name} isn't a supported workbook — use ${ACCEPTED_HECVAT_EXTS.join(" or ")}.`);
@@ -199,7 +213,7 @@ export function UploadPage({ navigate, setSessionId, sessionId, sessionStatus })
   }
 
   const readyToStart = Boolean(hecvatFile) && Boolean(service.trim());
-  const isDuplicateName = existingNames.includes(service.trim().toLowerCase());
+  const isDuplicateName = !DEMO_MODE && existingNames.includes(service.trim().toLowerCase());
 
   return (
     <PageShell>
@@ -215,20 +229,21 @@ export function UploadPage({ navigate, setSessionId, sessionId, sessionStatus })
           // without preventDefault on dragover, a real drop navigates away and opens the file
           role="button"
           tabIndex={0}
-          aria-label="Add the vendor's HECVAT — click or drop a file"
+          aria-label={DEMO_MODE ? "Sample HECVAT loaded" : "Add the vendor's HECVAT — click or drop a file"}
           className={cn(
-            "upload-glow surface-panel relative flex cursor-pointer flex-col items-center justify-center overflow-hidden border-dashed px-8 py-12 text-center transition-colors",
-            dragging
+            "upload-glow surface-panel relative flex flex-col items-center justify-center overflow-hidden border-dashed px-8 py-12 text-center transition-colors",
+            DEMO_MODE ? "cursor-default border-[rgba(255,90,100,0.28)]" : "cursor-pointer",
+            !DEMO_MODE && (dragging
               ? "border-crimson bg-[rgba(255,59,74,0.06)]"
-              : "border-[rgba(255,90,100,0.28)] hover:border-crimson"
+              : "border-[rgba(255,90,100,0.28)] hover:border-crimson")
           )}
-          onClick={() => hecvatInputRef.current?.click()}
+          onClick={() => { if (!DEMO_MODE) hecvatInputRef.current?.click(); }}
           onKeyDown={(e) => {
-            if (e.target !== e.currentTarget) return; // let the name field type its own spaces/enters
+            if (DEMO_MODE || e.target !== e.currentTarget) return; // let the name field type its own spaces/enters
             if (e.key === "Enter" || e.key === " ") { e.preventDefault(); hecvatInputRef.current?.click(); }
           }}
           onDragOver={(e) => e.preventDefault()}
-          onDragEnter={(e) => { e.preventDefault(); setDragging(true); }}
+          onDragEnter={(e) => { e.preventDefault(); if (!DEMO_MODE) setDragging(true); }}
           onDragLeave={(e) => {
             if (e.currentTarget.contains(e.relatedTarget)) return; // only an inner element, not a real leave
             setDragging(false);
@@ -247,7 +262,9 @@ export function UploadPage({ navigate, setSessionId, sessionId, sessionStatus })
             {hecvatFile ? hecvatFile.name : "Add the vendor's HECVAT"}
           </h3>
           <p className="mb-6 max-w-[400px] text-[13px] leading-[1.6] text-ink-dim">
-            {hecvatFile
+            {DEMO_MODE
+              ? "This online demo runs on a sample HECVAT, so it's already loaded. Click Start analysis to see what Sedona finds."
+              : hecvatFile
               ? "File selected. Enter a vendor name below and click Start analysis."
               : "Drop the filled HECVAT (.xlsx) here. We'll check each answer against your policies and flag the gaps."}
           </p>
@@ -272,16 +289,23 @@ export function UploadPage({ navigate, setSessionId, sessionId, sessionStatus })
                 id="vendor-service-name"
                 placeholder="e.g. Acme Cloud Services"
                 value={service}
+                readOnly={DEMO_MODE}
                 onChange={(e) => setService(e.target.value)}
                 className="text-[14px] placeholder:text-ink-faint"
               />
             </div>
-            <Button
-              variant="primary"
-              onClick={() => hecvatInputRef.current?.click()}
-            >
-              {hecvatFile ? "Change file" : "Browse files"}
-            </Button>
+            {DEMO_MODE ? (
+              <p className="text-[11.5px] leading-[1.5] text-ink-faint">
+                Uploads are off in the online demo, so nothing you add is checked.
+              </p>
+            ) : (
+              <Button
+                variant="primary"
+                onClick={() => hecvatInputRef.current?.click()}
+              >
+                {hecvatFile ? "Change file" : "Browse files"}
+              </Button>
+            )}
           </div>
 
           {/* native input stays hidden, triggered programmatically via hecvatInputRef */}
@@ -333,7 +357,7 @@ export function UploadPage({ navigate, setSessionId, sessionId, sessionStatus })
                       {f.status === "ok" ? "Parsed" : f.status === "fail" ? "Failed" : f.status === "uploading" ? "Uploading…" : "Ready"}
                     </Badge>
                     {/* let the user swap out a wrong file before starting — not while it's uploading */}
-                    {f.status === "ready" && !loading && (
+                    {f.status === "ready" && !loading && !DEMO_MODE && (
                       <button
                         type="button"
                         onClick={clearHecvat}

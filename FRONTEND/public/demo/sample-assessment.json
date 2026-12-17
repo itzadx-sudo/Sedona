@@ -1,0 +1,3276 @@
+{
+ "service_name": "Acme Cloud Services",
+ "hecvat_filename": "HECVAT_Filled.xlsx",
+ "source": "Sedona report generated 27 July 2026 for the sample HECVAT, rebuilt by scripts/demo/build_from_report.py",
+ "question_source": "no-model fallback wording (followup.py)",
+ "status_totals": {
+  "COMPLIANT": 113,
+  "GAP": 18,
+  "PARTIAL": 41,
+  "INSUFFICIENT_EVIDENCE": 23
+ },
+ "controls": [
+  {
+   "control_id": "DOCU-01",
+   "section": "Documentation"
+  },
+  {
+   "control_id": "DOCU-02",
+   "section": "Documentation"
+  },
+  {
+   "control_id": "DOCU-03",
+   "section": "Documentation"
+  },
+  {
+   "control_id": "DOCU-04",
+   "section": "Documentation"
+  },
+  {
+   "control_id": "DOCU-05",
+   "section": "Documentation"
+  },
+  {
+   "control_id": "DOCU-06",
+   "section": "Documentation"
+  },
+  {
+   "control_id": "DOCU-07",
+   "section": "Documentation"
+  },
+  {
+   "control_id": "ITAC-05",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-06",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-07",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-08",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-09",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-10",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-11",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-12",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-13",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-14",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-15",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-16",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-17",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "ITAC-18",
+   "section": "IT Accessibility"
+  },
+  {
+   "control_id": "THRD-01",
+   "section": "Third-Party Management"
+  },
+  {
+   "control_id": "THRD-02",
+   "section": "Third-Party Management"
+  },
+  {
+   "control_id": "THRD-03",
+   "section": "Third-Party Management"
+  },
+  {
+   "control_id": "THRD-04",
+   "section": "Third-Party Management"
+  },
+  {
+   "control_id": "THRD-05",
+   "section": "Third-Party Management"
+  },
+  {
+   "control_id": "CONS-01",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "CONS-02",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "CONS-03",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "CONS-04",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "CONS-05",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "CONS-06",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "CONS-07",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "CONS-08",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "CONS-09",
+   "section": "Consulting"
+  },
+  {
+   "control_id": "APPL-01",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-02",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-03",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-04",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-05",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-06",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-07",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-08",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-09",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-10",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-11",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-12",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "APPL-14",
+   "section": "Application Security"
+  },
+  {
+   "control_id": "AAAI-01",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-02",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-03",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-04",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-05",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-06",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-07",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-08",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-09",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-10",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-11",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-12",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-13",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-14",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-15",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-16",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-17",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "AAAI-18",
+   "section": "Access Control"
+  },
+  {
+   "control_id": "CHNG-01",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-02",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-03",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-04",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-05",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-06",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-07",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-08",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-09",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-10",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-11",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-12",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-13",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-14",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-15",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "CHNG-16",
+   "section": "Change Management"
+  },
+  {
+   "control_id": "DATA-01",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-02",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-03",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-04",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-05",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-06",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-07",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-08",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-09",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-10",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-11",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-12",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-13",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-14",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-15",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-16",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-17",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-18",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-19",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-20",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-21",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-22",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DATA-23",
+   "section": "Data Security"
+  },
+  {
+   "control_id": "DCTR-02",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-03",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-04",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-05",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-06",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-07",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-08",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-09",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-10",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-11",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-12",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-13",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-14",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-15",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "DCTR-16",
+   "section": "Data Center"
+  },
+  {
+   "control_id": "FIDP-01",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-02",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-03",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-04",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-05",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-06",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-07",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-08",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-09",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-10",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "FIDP-11",
+   "section": "Firewall & IDS/IPS"
+  },
+  {
+   "control_id": "PPPR-01",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-02",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-03",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-04",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-05",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-06",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-07",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-08",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-09",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-10",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-11",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-12",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-13",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-14",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "PPPR-15",
+   "section": "Policies, Processes & Procedures"
+  },
+  {
+   "control_id": "HFIH-01",
+   "section": "Incident Response"
+  },
+  {
+   "control_id": "HFIH-02",
+   "section": "Incident Response"
+  },
+  {
+   "control_id": "HFIH-03",
+   "section": "Incident Response"
+  },
+  {
+   "control_id": "HFIH-04",
+   "section": "Incident Response"
+  },
+  {
+   "control_id": "VULN-01",
+   "section": "Vulnerability Management"
+  },
+  {
+   "control_id": "VULN-02",
+   "section": "Vulnerability Management"
+  },
+  {
+   "control_id": "VULN-03",
+   "section": "Vulnerability Management"
+  },
+  {
+   "control_id": "VULN-04",
+   "section": "Vulnerability Management"
+  },
+  {
+   "control_id": "VULN-05",
+   "section": "Vulnerability Management"
+  },
+  {
+   "control_id": "VULN-06",
+   "section": "Vulnerability Management"
+  },
+  {
+   "control_id": "OPEM-01",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-02",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-03",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-04",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-05",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-06",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-07",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-08",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-09",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "OPEM-10",
+   "section": "Operational & Emerging Tech"
+  },
+  {
+   "control_id": "AIGN-01",
+   "section": "AI Governance"
+  },
+  {
+   "control_id": "AIGN-02",
+   "section": "AI Governance"
+  },
+  {
+   "control_id": "AIGN-03",
+   "section": "AI Governance"
+  },
+  {
+   "control_id": "AIGN-04",
+   "section": "AI Governance"
+  },
+  {
+   "control_id": "AIGN-05",
+   "section": "AI Governance"
+  },
+  {
+   "control_id": "AIPL-01",
+   "section": "AI Policy"
+  },
+  {
+   "control_id": "AIPL-02",
+   "section": "AI Policy"
+  },
+  {
+   "control_id": "AIPL-03",
+   "section": "AI Policy"
+  },
+  {
+   "control_id": "AIPL-04",
+   "section": "AI Policy"
+  },
+  {
+   "control_id": "AIPL-05",
+   "section": "AI Policy"
+  },
+  {
+   "control_id": "AISC-01",
+   "section": "AI Security"
+  },
+  {
+   "control_id": "AISC-02",
+   "section": "AI Security"
+  },
+  {
+   "control_id": "AISC-03",
+   "section": "AI Security"
+  },
+  {
+   "control_id": "AISC-04",
+   "section": "AI Security"
+  },
+  {
+   "control_id": "AISC-05",
+   "section": "AI Security"
+  },
+  {
+   "control_id": "AIML-01",
+   "section": "AI/ML Data Separation"
+  },
+  {
+   "control_id": "AIML-02",
+   "section": "AI/ML Data Separation"
+  },
+  {
+   "control_id": "AIML-03",
+   "section": "AI/ML Data Separation"
+  },
+  {
+   "control_id": "AIML-04",
+   "section": "AI/ML Data Separation"
+  },
+  {
+   "control_id": "AIML-05",
+   "section": "AI/ML Data Separation"
+  },
+  {
+   "control_id": "AIML-06",
+   "section": "AI/ML Data Separation"
+  },
+  {
+   "control_id": "AIML-07",
+   "section": "AI/ML Data Separation"
+  },
+  {
+   "control_id": "AIML-08",
+   "section": "AI/ML Data Separation"
+  },
+  {
+   "control_id": "AILM-01",
+   "section": "LLM Privileges"
+  },
+  {
+   "control_id": "AILM-03",
+   "section": "LLM Privileges"
+  },
+  {
+   "control_id": "AILM-04",
+   "section": "LLM Privileges"
+  },
+  {
+   "control_id": "AILM-05",
+   "section": "LLM Privileges"
+  },
+  {
+   "control_id": "AILM-06",
+   "section": "LLM Privileges"
+  },
+  {
+   "control_id": "AILM-07",
+   "section": "LLM Privileges"
+  }
+ ],
+ "questions": {
+  "items": [
+   {
+    "control_id": "DOCU-03",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Have you undergone a SSAE 18/SOC 2 audit?",
+    "reference": "HECVAT · Documentation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response contradicts the requirement for a recent SSAE 18/SOC 2 audit. The provided evidence is absent, further compounding the gap."
+   },
+   {
+    "control_id": "DOCU-04",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you conform with a specific industry standard security framework (e.g., NIST Cybersecurity Framework, CIS Controls, I?",
+    "reference": "HECVAT · Documentation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response contradicts HECVAT’s requirement for adherence to a recognized security framework (e.g., NIST CSF, CIS Controls, ISO 27001). There is no relevant policy in Context A to assess this."
+   },
+   {
+    "control_id": "ITAC-06",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Has a VPAT or ACR been created or updated for the solution and version under consideration within the past 12 months?",
+    "reference": "HECVAT · IT Accessibility",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor simply stated ‘Yes’ without providing a link to the VPAT or ACR. Context A requires a *reference* to the document (Web Link to Accessibility Statement or VPAT). While the response aligns with HECVAT's compliant answer, it doesn't meet Murdoch University's policy requirement for documentation and verification."
+   },
+   {
+    "control_id": "ITAC-10",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have documentation to support the accessibility features of your solution?",
+    "reference": "HECVAT · IT Accessibility",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s simple ‘Yes’ response does not provide sufficient detail to demonstrate documented support. Context A requires a description of the processes and procedures involved. Vendor evidence is lacking."
+   },
+   {
+    "control_id": "ITAC-17",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Can all functions of the application or service be performed using only the keyboard?",
+    "reference": "HECVAT · IT Accessibility",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response is a simple ‘Yes,’ but does not provide any supporting evidence or detail regarding how the application meets accessibility requirements. Context A requires specific details about keyboard functionality. The SOC 2 report doesn't offer sufficient insight into this control."
+   },
+   {
+    "control_id": "ITAC-18",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does your product rely on activating a special \"accessibility mode,\" a \"lite version,\" or using an alternate interface (?",
+    "reference": "HECVAT · IT Accessibility",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response aligns with Murdoch University's policy (Context A - ITAC-18) which requires a clear statement on whether accessibility features are implemented through dedicated modes or alternative interfaces. The SOC 2 report does not provide sufficient evidence to confirm this assertion."
+   },
+   {
+    "control_id": "THRD-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you perform security assessments of third-party companies with which you share data (e.g., hosting providers, cloud s?",
+    "reference": "HECVAT · Third-Party Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "Vendor evidence is lacking. The SOC 2 report does not provide specific details about the security assessments performed, their scope, or the methodologies used. Murdoch University requires demonstrable evidence of these assessments to ensure alignment with its policy."
+   },
+   {
+    "control_id": "THRD-04",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have an implemented third-party management strategy?",
+    "reference": "HECVAT · Third-Party Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response is a simple ‘Yes,’ but lacks detail regarding the scope, processes, and documentation of their strategy. Context A requires addressing national or regional regulations, which isn't mentioned. The SOC 2 report doesn’t provide sufficient evidence to confirm a robust strategy beyond basic change management."
+   },
+   {
+    "control_id": "THRD-05",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have a process and implemented procedures for managing your hardware supply chain (e.g., telecommunications equip?",
+    "reference": "HECVAT · Third-Party Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response references a ‘change management policy,’ but doesn't detail how this policy specifically addresses hardware supply chain management (e.g., export licensing, equipment security). Murdoch requires a documented process covering these aspects as per Policy 1."
+   },
+   {
+    "control_id": "CONS-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Will the consultant require access to the institution's network resources?",
+    "reference": "HECVAT · Consulting",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response aligns with the policy requirement (Policy 1 & 2) of requiring legitimate business need for IT resource access. However, without further evidence demonstrating that a legitimate business need has been assessed and documented, it is considered partially compliant. The SOC 2 report does not provide sufficient detail to confirm this."
+   },
+   {
+    "control_id": "CONS-02",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Has the consultant received training on (sensitive, HIPAA, PCI, etc.) data handling?",
+    "reference": "HECVAT · Consulting",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response contradicts Murdoch University's policy requiring consultants to receive training on sensitive data handling (PRPO-07 and PRPO-08). The vendor evidence does not corroborate this claim."
+   },
+   {
+    "control_id": "CONS-03",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Is the data encrypted (at rest) while in the consultant's possession?",
+    "reference": "HECVAT · Consulting",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "VERY_HIGH",
+    "gap_description": "The vendor’s response indicates a lack of data encryption at rest, which contradicts Murdoch University's policy requiring secure data handling (DATA-18 and 4.3.2 in Context A). This poses a significant risk to sensitive institutional data."
+   },
+   {
+    "control_id": "CONS-04",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Can access be restricted based on source IP address?",
+    "reference": "HECVAT · Consulting",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "HIGH",
+    "gap_description": "Murdoch University policy (Policy 1 and Policy 2) mandates the use of encrypted authentication mechanisms and restricts modification of production data. The vendor’s response indicates a lack of source IP address-based access restrictions, directly contradicting these policies. This creates a significant risk to data security."
+   },
+   {
+    "control_id": "CONS-05",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Will the consulting take place on-premises?",
+    "reference": "HECVAT · Consulting",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response aligns with the HECVAT compliant response of ‘No’. However, Murdoch University policy (Context A) does not explicitly state a requirement regarding on-premises consulting. Therefore, while aligned with HECVAT, there is no documented policy to assess against."
+   },
+   {
+    "control_id": "CONS-07",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Will the consultant require an account within the institution's domain (@*.edu)?",
+    "reference": "HECVAT · Consulting",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "CONTEXT A states that all contractors, consultants, or other non-employees require a user account. The vendor’s response indicates they do not require one, which contradicts this policy requirement. While the SOC 2 report mentions independence and limitations of scope, it doesn't confirm compliance with Murdoch University’s policies."
+   },
+   {
+    "control_id": "CONS-08",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Will any data be transferred to the consultant's possession?",
+    "reference": "HECVAT · Consulting",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor did not provide a response to the question regarding data transfer. Murdoch University policy (PDAT-04) requires knowledge of any institutional data shared outside the US. Without a response, it’s impossible to assess compliance."
+   },
+   {
+    "control_id": "CONS-09",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Will the consultant need remote access to the institution's network or systems?",
+    "reference": "HECVAT · Consulting",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor did not provide an answer to the question regarding remote access needs. Murdoch University policy (Context A) requires a legitimate business need and prompt disabling of privileges for contractors. Without an affirmative response indicating such a need and planned limitations, this control is not met."
+   },
+   {
+    "control_id": "APPL-05",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does your application provide separation of duties between security administration, system administration, and standard?",
+    "reference": "HECVAT · Application Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response is affirmative but lacks detail regarding the specific implementation of separation of duties. Murdoch University policy (Policy 1 and Policy 3) requires a detailed process. The SOC 2 report does not provide sufficient evidence to confirm the effectiveness of this control."
+   },
+   {
+    "control_id": "APPL-10",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have a process and implemented procedures for managing your software supply chain (e.g., libraries, repositories,?",
+    "reference": "HECVAT · Application Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response is a simple ‘Yes,’ but does not provide details about the process or implemented procedures. Murdoch requires specifics as outlined in Policy 1. Further investigation is needed to determine if the stated process meets Murdoch's requirements."
+   },
+   {
+    "control_id": "APPL-11",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Have your developers been trained in secure coding techniques?",
+    "reference": "HECVAT · Application Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor provides evidence of training but doesn’t specify the scope or frequency. Murdoch requires mandatory annual refresher training as per PPPR-12. The SOC 2 report only mentions ‘annual refreshers’ without detail."
+   },
+   {
+    "control_id": "APPL-12",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Was your application developed using secure coding techniques?",
+    "reference": "HECVAT · Application Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s affirmation lacks specific details regarding the secure coding techniques employed. While they state ‘yes,’ it doesn't demonstrate adherence to Murdoch University’s policy requirements (as evidenced by APPL-11 and APPL-06). Further investigation is needed to understand the scope of their secure coding practices."
+   },
+   {
+    "control_id": "AAAI-04",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does the system have password complexity or length limitations and/or restrictions?",
+    "reference": "HECVAT · Access Control",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MEDIUM",
+    "gap_description": "Vendor evidence does not corroborate the claim of password complexity enforcement. The SOC 2 report mentions system controls but doesn’t explicitly state that password complexity is enforced according to Murdoch University's policy (Policy 4). HECVAT requires a ‘Yes’ response for this control."
+   },
+   {
+    "control_id": "AAAI-07",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are there any passwords/passphrases hard-coded into your systems or solutions?",
+    "reference": "HECVAT · Access Control",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "VERY_HIGH",
+    "gap_description": "CONTEXT A requires a definitive statement about the absence of hardcoded passwords/p assphrases. The vendor’s response alone is insufficient to confirm compliance. Vendor evidence does not provide corroborating details."
+   },
+   {
+    "control_id": "AAAI-11",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Can you provide the institution documentation regarding the retention period for those logs, how logs are protected, and?",
+    "reference": "HECVAT · Access Control",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s ‘Yes’ response is insufficient. Murdoch University policy (Policy 1 & Policy 3) requires a detailed explanation of log retention periods (12 months), protection mechanisms (SIEM forwarding and non-repudiation), and access controls for auditors or administrators. The vendor has not provided this information, leaving the risk assessment incomplete."
+   },
+   {
+    "control_id": "AAAI-14",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does your application support directory integration for user accounts?",
+    "reference": "HECVAT · Access Control",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "Vendor evidence lacks specific details on the directory integration method. While stating ‘Yes’ to support is sufficient for HECVAT compliance, Murdoch University requires a more detailed understanding of how this integration functions and its security implications."
+   },
+   {
+    "control_id": "AAAI-17",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: If the institution does not use SSO, does your application and/or user frontend/portal support multifactor authenticatio?",
+    "reference": "HECVAT · Access Control",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response indicates a lack of support for multifactor authentication, which contradicts Murdoch University's policy requiring MFA unless technically or procedurally restricted (Policy 5). This represents a significant gap in security."
+   },
+   {
+    "control_id": "CHNG-02",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does the system support client customizations from one release to another?",
+    "reference": "HECVAT · Change Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s confirmation is insufficient as it lacks detail on the process for verifying compatibility and managing potential conflicts. Context A requires a fully implemented solution support strategy outlining version support and customer utilization."
+   },
+   {
+    "control_id": "CHNG-05",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does your change management process minimally include authorization, impact analysis, testing, and validation before mov?",
+    "reference": "HECVAT · Change Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response is a simple ‘Yes,’ but CONTEXT A outlines a more detailed process including authorization, impact analysis, testing and validation. The vendor evidence does not provide sufficient detail to confirm these elements are implemented. While the vendor claims compliance, it's unclear if all aspects of Murdoch University’s policy are met."
+   },
+   {
+    "control_id": "CHNG-06",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does your change management process verify that all required third-party libraries and dependencies are still supported?",
+    "reference": "HECVAT · Change Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response directly contradicts Murdoch University's policy (Policy 1 & 2) which mandates verification of third-party library support during changes. This represents a significant risk to system stability and security."
+   },
+   {
+    "control_id": "CHNG-12",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have a technology roadmap, for at least the next two years, for enhancements and bug fixes for the solution being?",
+    "reference": "HECVAT · Change Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "While the vendor states they have a roadmap, no evidence was provided to corroborate this claim. Murdoch University requires documented proof of a technology roadmap for at least two years."
+   },
+   {
+    "control_id": "CHNG-16",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have a systems management and configuration strategy that encompasses servers, appliances, cloud services, applic?",
+    "reference": "HECVAT · Change Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s ‘Yes’ response lacks detail regarding the scope and implementation of their systems management strategy. Context A requires a detailed description including servers, appliances, cloud services, applications, and mobile devices. The SOC 2 report (Vendor Evidence 1) mentions complementary user entity controls but doesn't confirm a comprehensive strategy for Murdoch University."
+   },
+   {
+    "control_id": "DATA-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Will the institution's data be stored on any devices (database servers, file servers, SAN, NAS, etc.) configured with no?",
+    "reference": "HECVAT · Data Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "NOT_SCORED",
+    "gap_description": "LLM response could not be parsed."
+   },
+   {
+    "control_id": "DATA-07",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do backups containing the institution's data ever leave the institution's data zone either physically or via network rou?",
+    "reference": "HECVAT · Data Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "VERY_HIGH",
+    "gap_description": "The vendor’s response directly contradicts Murdoch University's policy (DATA-07) which explicitly states that backups containing institutional data should *never* leave the institution’s data zone. This represents a significant risk to data security and compliance."
+   },
+   {
+    "control_id": "DATA-10",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Can the institution extract a full or partial backup of data?",
+    "reference": "HECVAT · Data Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s claim of being able to extract a backup needs further validation. Murdoch University policy (PDAT-04) requires careful consideration of data sharing outside the US and mandates detailed documentation. The SOC 2 report does not provide sufficient detail on how backups are handled or secured, particularly regarding compliance with international regulations. The vendor’s response lacks specifics about backup procedures, encryption methods, and controls to prevent unauthorized extraction."
+   },
+   {
+    "control_id": "DATA-11",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do current backups include all operating system software, utilities, security software, application software, and data f?",
+    "reference": "HECVAT · Data Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "Vendor confirmation lacks specific details regarding the scope of ‘all’ operating system software, utilities, security software, application software, and data files. Without further clarification and evidence demonstrating comprehensive coverage, it's difficult to assess full compliance with Murdoch University’s requirements for disaster recovery."
+   },
+   {
+    "control_id": "DATA-15",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have a media handling process that is documented and currently implemented that meets established business needs?",
+    "reference": "HECVAT · Data Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s confirmation of a media handling process is insufficient. Murdoch University policy (ICT Security Policy 1.pdf) requires a *documented* and *implemented* process that meets established business needs and regulatory requirements, including end-of-life, repurposing, and data-sanitization procedures. The vendor has not provided evidence to demonstrate this documentation or implementation."
+   },
+   {
+    "control_id": "DATA-18",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have a documented and currently implemented strategy for securing employee workstations when they work remotely (?",
+    "reference": "HECVAT · Data Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response is a simple ‘Yes’ without detailing the strategy. Murdoch University policy (Policy 1) requires a *documented and currently implemented* strategy. The vendor evidence does not provide sufficient detail to confirm compliance with this requirement."
+   },
+   {
+    "control_id": "DATA-20",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are ownership rights to all data, inputs, outputs, and metadata retained by the institution?",
+    "reference": "HECVAT · Data Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s assertion of ‘Yes’ does not align with Murdoch University's policy requirements (PDAT-03 and PDAT-07) which mandate careful consideration of data combinations and access controls. The SOC 2 report provides limited detail on how ownership is maintained, requiring further investigation to confirm compliance."
+   },
+   {
+    "control_id": "DATA-22",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are involatile backup copies made according to predefined schedules and securely stored and protected?",
+    "reference": "HECVAT · Data Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response is a simple ‘Yes’ without providing details about backup schedules, storage locations, or security measures. Policy 5 and 4 state that devices kept in a physical secured space not accessible by unauthorized users are exempt from this standard, but does not cover backups. The SOC 2 report mentions data encryption and regular backups but lacks specifics regarding Murdoch University's defined schedule and secure storage requirements."
+   },
+   {
+    "control_id": "DCTR-06",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does a physical barrier fully enclose the physical space, preventing unauthorized physical contact with any of your devi?",
+    "reference": "HECVAT · Data Center",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s ‘Yes’ response does not provide sufficient detail to confirm full compliance. Policy A states that a physical barrier *fully* encloses the space. The vendor has not demonstrated this is the case."
+   },
+   {
+    "control_id": "DCTR-10",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are redundant power strategies tested?",
+    "reference": "HECVAT · Data Center",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "Vendor response is a simple ‘Yes’ without detail on the testing frequency or scope. Murdoch University policy (Policy 5) requires documented disaster recovery plans that are regularly tested. The vendor's response does not demonstrate sufficient evidence of regular testing."
+   },
+   {
+    "control_id": "DCTR-14",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you require multifactor authentication for all administrative accounts in your environment?",
+    "reference": "HECVAT · Data Center",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "HIGH",
+    "gap_description": "Vendor does not meet Murdoch University’s policy requiring MFA for administrative accounts. This represents a significant risk as it leaves systems vulnerable to unauthorized access."
+   },
+   {
+    "control_id": "DCTR-15",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are you using your cloud provider's available hardening tools or pre-hardened images?",
+    "reference": "HECVAT · Data Center",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s confirmation lacks specifics regarding *which* hardening tools or pre-hardened images are being utilized. Simply stating ‘yes’ does not demonstrate adherence to Murdoch University's requirement for detailed documentation and validation of the chosen solutions. Further investigation is needed."
+   },
+   {
+    "control_id": "DCTR-16",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does your cloud solution provider have access to your encryption keys?",
+    "reference": "HECVAT · Data Center",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response aligns with the HECVAT compliant response of ‘No’. However, Context A requires a description of key management practices. The vendor evidence does not provide sufficient detail to confirm this requirement is met. It only states that data is encrypted and backed up but doesn't elaborate on the process for managing encryption keys."
+   },
+   {
+    "control_id": "FIDP-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are you utilizing a stateful packet inspection (SPI) firewall?",
+    "reference": "HECVAT · Firewall & IDS/IPS",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "CONTEXT B does not provide sufficient detail to corroborate the vendor’s claim. While they state they use a SPI firewall, it doesn't demonstrate how this aligns with Murdoch University's requirements as outlined in POLICY 1 (HECVAT_TEMPLATE | Firewall & IDS/IPS). Further investigation is needed."
+   },
+   {
+    "control_id": "FIDP-02",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have a documented policy for firewall change requests?",
+    "reference": "HECVAT · Firewall & IDS/IPS",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "Vendor response is a simple 'Yes' and does not provide details of the documented policy. Context A requires a documented policy, but doesn’t specify content. The vendor has not provided evidence of this policy."
+   },
+   {
+    "control_id": "FIDP-03",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Have you implemented an intrusion detection system (network-based)?",
+    "reference": "HECVAT · Firewall & IDS/IPS",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "Vendor did not provide evidence to corroborate the implementation of a network-based intrusion detection system. Murdoch University policy (FIDP-04) requires confirmation of this control."
+   },
+   {
+    "control_id": "FIDP-05",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are audit logs available for all changes to the network, firewall, IDS, and IPS systems?",
+    "reference": "HECVAT · Firewall & IDS/IPS",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "Vendor response is ‘Yes’ but CONTEXT A requires specific details about logging implementation (retention, access for administrators/auditors). Vendor evidence does not provide sufficient detail to confirm compliance. The HECVAT compliant response is ‘Yes’, however the policy requires more than a simple affirmation."
+   },
+   {
+    "control_id": "FIDP-07",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Have you implemented an intrusion prevention system (network-based)?",
+    "reference": "HECVAT · Firewall & IDS/IPS",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "Vendor response is affirmative but lacks detail regarding implementation and monitoring as required by Policy 10 (FIDP-10). The vendor’s SOC 2 report does not provide sufficient evidence of 24x7x365 intrusion monitoring. Murdoch requires a brief summary of its implementation."
+   },
+   {
+    "control_id": "FIDP-10",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Is intrusion monitoring performed internally or by a third-party service?",
+    "reference": "HECVAT · Firewall & IDS/IPS",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "Vendor evidence is lacking. Context A requires a brief summary of implementation, which the vendor did not provide. While the response ‘Yes’ aligns with HECVAT's compliant response, it lacks supporting details to confirm compliance."
+   },
+   {
+    "control_id": "FIDP-11",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you monitor for intrusions on a 24 x 7 x 365 basis?",
+    "reference": "HECVAT · Firewall & IDS/IPS",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response aligns with the HECVAT compliant response (Yes). However, Context A requires a brief summary of its implementation. The vendor evidence does not provide this detail, leaving the level of assurance uncertain."
+   },
+   {
+    "control_id": "PPPR-02",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Can your organization comply with institutional policies on privacy and data protection with regard to users of institut?",
+    "reference": "HECVAT · Policies, Processes & Procedures",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor states non-compliance with Murdoch’s policies. Context A requires confirmation of compliance. Vendor evidence does not provide sufficient detail to confirm alignment with institutional requirements."
+   },
+   {
+    "control_id": "PPPR-09",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are information security principles designed into the product lifecycle?",
+    "reference": "HECVAT · Policies, Processes & Procedures",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response is a simple ‘Yes,’ but lacks detail regarding *how* information security principles are designed into the product lifecycle. Context A requires demonstrating this design-in process. The SOC 2 report mentions training and procedures, but doesn't explicitly state how these relate to the lifecycle."
+   },
+   {
+    "control_id": "PPPR-10",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Will you comply with applicable breach notification laws?",
+    "reference": "HECVAT · Policies, Processes & Procedures",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "NOT_SCORED",
+    "gap_description": "LLM response could not be parsed."
+   },
+   {
+    "control_id": "PPPR-15",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does your organization have physical security controls and policies in place?",
+    "reference": "HECVAT · Policies, Processes & Procedures",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "Vendor confirmation is insufficient. Context A requires a ‘Yes’ response but does not specify the nature or scope of these controls. Further investigation is needed to determine if the vendor's policies meet Murdoch University’s requirements."
+   },
+   {
+    "control_id": "HFIH-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have a formal incident response plan?",
+    "reference": "HECVAT · Incident Response",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response is a simple ‘Yes,’ but lacks detail regarding the plan's scope, procedures, and team composition as outlined in Murdoch University’s policy. The SOC 2 report does not provide sufficient evidence of a robust IRP."
+   },
+   {
+    "control_id": "VULN-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are your systems and applications scanned with an authenticated user account for vulnerabilities (that are remediated) p?",
+    "reference": "HECVAT · Vulnerability Management",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response is a simple ‘Yes,’ but CONTEXT A requires specifics about the scanning process (authenticated user account) and remediation. The SOC 2 report doesn't provide sufficient detail to confirm compliance with Murdoch University’s requirements. It only states that systems are validated after containment, which isn’t equivalent to proactive scanning prior to releases."
+   },
+   {
+    "control_id": "OPEM-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you support role-based access control (RBAC) for system administrators?",
+    "reference": "HECVAT · Operational & Emerging Tech",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor explicitly states they do not support RBAC, directly contradicting Murdoch University’s policy requirement (Policy 1 and Policy 2) as outlined in Context A. This represents a significant gap in security controls."
+   },
+   {
+    "control_id": "OPEM-03",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Can you provide overall system and/or application architecture diagrams including a full description of the data communi?",
+    "reference": "HECVAT · Operational & Emerging Tech",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response directly contradicts the requirement outlined in Policy 1 and Policy 2 of Context A. The vendor has not provided the necessary system architecture diagrams or data communications details as requested."
+   },
+   {
+    "control_id": "OPEM-05",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Are your remote actions and changes logged or otherwise visible to the campus? (IF YES to OPAP-06)?",
+    "reference": "HECVAT · Operational & Emerging Tech",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response directly contradicts Murdoch University's policy (CONTEXT A) which requires remote actions and changes to be logged or otherwise visible. Vendor evidence does not corroborate this requirement."
+   },
+   {
+    "control_id": "OPEM-06",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: If you maintain remote access to the system, will you handle data in a FERPA-compliant manner?",
+    "reference": "HECVAT · Operational & Emerging Tech",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response contradicts the explicit requirement in Policy 1 and Policy 2 which state ‘Yes’. The SOC 2 report provides some details about access controls but doesn't confirm FERPA compliance. This represents a significant gap."
+   },
+   {
+    "control_id": "OPEM-07",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you support campus status monitoring through SNMPv3 or other means?",
+    "reference": "HECVAT · Operational & Emerging Tech",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response contradicts Murdoch University's policy (Policy 1 & 2) which explicitly requires support for campus status monitoring via SNMPv3. The vendor’s negative response indicates a significant gap in compliance."
+   },
+   {
+    "control_id": "OPEM-08",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Describe or provide a reference to any other safeguards used to monitor for malicious activity.?",
+    "reference": "HECVAT · Operational & Emerging Tech",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor did not provide any information regarding monitoring safeguards. Murdoch University policy (Policy 1) requires a description of such safeguards. Since no relevant policy exists in Context A, it cannot be assessed."
+   },
+   {
+    "control_id": "OPEM-09",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Describe how long your organization has conducted business in this area.?",
+    "reference": "HECVAT · Operational & Emerging Tech",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor did not provide a response to the requirement. Without any information about their experience in this area, it’s impossible to assess alignment with Murdoch University's policy."
+   },
+   {
+    "control_id": "OPEM-10",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you have existing higher education customers?",
+    "reference": "HECVAT · Operational & Emerging Tech",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response contradicts Murdoch University’s policy (Policy 1 & 2) which explicitly states they have existing higher education customers. The SOC 2 report does not provide sufficient evidence to corroborate the vendor's claim."
+   },
+   {
+    "control_id": "AIGN-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Does your solution have an AI risk model when developing or implementing your solution's AI model?",
+    "reference": "HECVAT · AI Governance",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "Vendor evidence is lacking. Context A requires examples like NIST AI RMF, OWASP Top 10, RAFT, or MITRE ATLAS to demonstrate the risk model. The vendor’s ‘Yes’ response does not provide any detail about the model itself or how it aligns with these examples."
+   },
+   {
+    "control_id": "AIGN-03",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Have your staff completed responsible AI training?",
+    "reference": "HECVAT · AI Governance",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "Vendor provides only a ‘Yes’ response without supporting evidence or details about the training provided. Murdoch University requires documentation of responsible AI training and its frequency (Policy 1). The vendor's response does not meet this requirement."
+   },
+   {
+    "control_id": "AIPL-02",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Have you identified and measured AI risks?",
+    "reference": "HECVAT · AI Policy",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "HIGH",
+    "gap_description": "CONTEXT A requires documentation and policies around measuring AI risk. Vendor response is a simple ‘Yes’ without supporting evidence or details of the measurement process. The SOC 2 report mentions a risk matrix but doesn't demonstrate how risks are identified and measured."
+   },
+   {
+    "control_id": "AISC-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: If sensitive data is introduced to your solution's AI model, can the data be removed from the AI model by request?",
+    "reference": "HECVAT · AI Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "VERY_HIGH",
+    "gap_description": "The vendor’s response contradicts Murdoch University's policy (CONTEXT A, AISC-01) which explicitly requires the ability to remove sensitive data from an AI model by request. This represents a significant risk to data privacy and compliance."
+   },
+   {
+    "control_id": "AISC-02",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Is user input data used to influence your solution's AI model?",
+    "reference": "HECVAT · AI Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response aligns with the HECVAT compliant response of ‘No’. However, the SOC 2 report (Vendor Evidence 1 & 2) indicates a lack of specific controls to prevent user input from influencing the AI model. The guidance in Policy 1 and 2 explicitly requires clarification on this point, which the vendor has not provided."
+   },
+   {
+    "control_id": "AISC-04",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Please describe how you validate user inputs.?",
+    "reference": "HECVAT · AI Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor did not provide a response to the question regarding user input validation. This directly contradicts Policy 11.1.2 and 11.1.3 within ICT Security Standard 1.pdf which mandates application-level input validation and error handling."
+   },
+   {
+    "control_id": "AISC-05",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you plan for and mitigate supply-chain risk related to your AI features?",
+    "reference": "HECVAT · AI Security",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "PARTIAL",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response is a simple ‘Yes,’ but lacks specifics regarding SAST and SBOM attestations as required by Policy 2. The evidence provided does not demonstrate these controls are in place or being actively monitored."
+   },
+   {
+    "control_id": "AIML-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you separate ML training data from your ML solution data?",
+    "reference": "HECVAT · AI/ML Data Separation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "VERY_HIGH",
+    "gap_description": "The vendor’s response contradicts Murdoch University's policy (CONTEXT A) which explicitly requires separation of ML training data from production data to protect institutional information. The SOC 2 report (CONTEXT B) mentions procedures for inspecting the IPE and mapping data between systems, but doesn’t confirm a separation strategy is in place."
+   },
+   {
+    "control_id": "AIML-02",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you authenticate and verify your ML model's feedback?",
+    "reference": "HECVAT · AI/ML Data Separation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response directly contradicts the policy requirement to authenticate and verify ML model feedback. This poses a significant risk of model skewing and inaccurate predictions."
+   },
+   {
+    "control_id": "AIML-03",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Is your ML training data vetted, validated, and verified before training the solution's AI model?",
+    "reference": "HECVAT · AI/ML Data Separation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "HIGH",
+    "gap_description": "The vendor’s response directly contradicts Murdoch University's policy requirement (Context A) that mandates vetting, validation, and verification of ML training data. This represents a significant risk to the integrity and reliability of the AI model."
+   },
+   {
+    "control_id": "AIML-04",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Is your ML training data monitored and audited?",
+    "reference": "HECVAT · AI/ML Data Separation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response contradicts Murdoch University's policy (AIML-04) which requires monitoring and auditing of ML training data. The vendor evidence does not provide any corroborating information to support their claim."
+   },
+   {
+    "control_id": "AIML-05",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Have you limited access to your ML training data to only staff with an explicit business need?",
+    "reference": "HECVAT · AI/ML Data Separation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response contradicts Murdoch University's policy (AIML-05 & AIML-01) which explicitly requires limiting access to ML training data based on a business need. Vendor evidence does not provide sufficient detail or assurance regarding this requirement."
+   },
+   {
+    "control_id": "AIML-06",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Have you implemented adversarial training or other model defense mechanisms to protect your ML-related features?",
+    "reference": "HECVAT · AI/ML Data Separation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MINOR",
+    "gap_description": "The vendor’s response directly contradicts the policy guidance requiring implementation of adversarial training or other model defense mechanisms. The vendor evidence does not provide any corroborating information."
+   },
+   {
+    "control_id": "AIML-08",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you watermark your ML training data?",
+    "reference": "HECVAT · AI/ML Data Separation",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response contradicts the Murdoch University policy requiring watermarking of ML training data to aid in incident response. This represents a significant gap in data protection."
+   },
+   {
+    "control_id": "AILM-01",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you limit your solution's LLM privileges by default?",
+    "reference": "HECVAT · LLM Privileges",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "INSUFFICIENT_EVIDENCE",
+    "rmf_level": "NOT_SCORED",
+    "gap_description": "LLM response could not be parsed."
+   },
+   {
+    "control_id": "AILM-06",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you leverage LLM model tuning or other model validation mechanisms?",
+    "reference": "HECVAT · LLM Privileges",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor’s response contradicts the policy guidance which explicitly requires leveraging model tuning and validation mechanisms. The SOC 2 evidence does not provide sufficient detail to corroborate this claim."
+   },
+   {
+    "control_id": "AILM-07",
+    "question": "Can you describe in more detail how your organisation addresses the following requirement: Do you perform taint tracing or tracking on all plugin content related to the LLM?",
+    "reference": "HECVAT · LLM Privileges",
+    "answered": false,
+    "answer": null,
+    "skipped": false,
+    "skip": null,
+    "status": "GAP",
+    "rmf_level": "MEDIUM",
+    "gap_description": "The vendor did not respond to the question regarding taint tracing or tracking of LLM plugins. This directly contradicts the policy requirement outlined in Context A (Policy 1 & 2). Without a response, it's impossible to assess compliance."
+   }
+  ],
+  "total": 82,
+  "answered_count": 0,
+  "skipped_count": 0
+ },
+ "results": {
+  "counts": {
+   "vh": 0,
+   "h": 14,
+   "m": 23,
+   "mn": 22,
+   "l": 0
+  },
+  "risks": [
+   {
+    "control_id": "DOCU-03",
+    "severity": "h",
+    "title": "Documentation",
+    "description": "The vendor’s response contradicts the requirement for a recent SSAE 18/SOC 2 audit. The provided evidence is absent, further compounding the gap.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to provide documentation of a current, executed within the past year Attestation of Compliance (AoC) or Report on Compliance (RoC).",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 24,
+    "source_cell": "C24",
+    "requirement": "Have you undergone a SSAE 18/SOC 2 audit?",
+    "vendor_response": "No",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DOCU-04",
+    "severity": "mn",
+    "title": "Documentation",
+    "description": "The vendor’s response contradicts HECVAT’s requirement for adherence to a recognized security framework (e.g., NIST CSF, CIS Controls, ISO 27001). There is no relevant policy in Context A to assess this.",
+    "source": "HECVAT",
+    "recommendation": null,
+    "policy_alignment": "NOT_ASSESSED",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 25,
+    "source_cell": "C25",
+    "requirement": "Do you conform with a specific industry standard security framework (e.g., NIST Cybersecurity Framework, CIS Controls, ISO 27001, etc.)?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "ITAC-06",
+    "severity": "h",
+    "title": "IT Accessibility",
+    "description": "The vendor simply stated ‘Yes’ without providing a link to the VPAT or ACR. Context A requires a *reference* to the document (Web Link to Accessibility Statement or VPAT). While the response aligns with HECVAT's compliant answer, it doesn't meet Murdoch University's policy requirement for documentation and verification.",
+    "source": "HECVAT",
+    "recommendation": "Request vendor provide a link to the VPAT/ACR for review. Verify the date of last update is within the past 12 months.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Web Link to Accessibility Statement or VPAT",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "IT Accessibility",
+    "source_row": 25,
+    "source_cell": "C25",
+    "requirement": "Has a VPAT or ACR been created or updated for the solution and version under consideration within the past 12 months?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "PARTIAL",
+    "schema_version": 1
+   },
+   {
+    "control_id": "ITAC-10",
+    "severity": "mn",
+    "title": "IT Accessibility",
+    "description": "The vendor’s simple ‘Yes’ response does not provide sufficient detail to demonstrate documented support. Context A requires a description of the processes and procedures involved. Vendor evidence is lacking.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation outlining the accessibility features and supporting processes from the vendor.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "Policy 2: hecva t_template | IT Accessibility - Control: ITAC-09 - Question: Do you have a documented and implemented process for reporting and tracking accessibility issues?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "IT Accessibility",
+    "source_row": 29,
+    "source_cell": "C29",
+    "requirement": "Do you have documentation to support the accessibility features of your solution?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "ITAC-17",
+    "severity": "mn",
+    "title": "IT Accessibility",
+    "description": "The vendor’s response is a simple ‘Yes,’ but does not provide any supporting evidence or detail regarding how the application meets accessibility requirements. Context A requires specific details about keyboard functionality. The SOC 2 report doesn't offer sufficient insight into this control.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation from the vendor detailing the implemented accessibility features and testing procedures to demonstrate compliance with Murdoch University’s IT Accessibility policy (ITAC-17).",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: ITAC-17 Section: IT Accessibility Question: Can all functions of the application or service be performed using only the keyboard? Compliant Response: Yes",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "IT Accessibility",
+    "source_row": 36,
+    "source_cell": "C36",
+    "requirement": "Can all functions of the application or service be performed using only the keyboard?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "THRD-01",
+    "severity": "h",
+    "title": "Third-Party Management",
+    "description": "Vendor evidence is lacking. The SOC 2 report does not provide specific details about the security assessments performed, their scope, or the methodologies used. Murdoch University requires demonstrable evidence of these assessments to ensure alignment with its policy.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation outlining the vendor’s third-party security assessment program, including frequency, scope, and methodology.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 30,
+    "source_cell": "C30",
+    "requirement": "Do you perform security assessments of third-party companies with which you share data (e.g., hosting providers, cloud services, PaaS, IaaS, SaaS)?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "THRD-04",
+    "severity": "h",
+    "title": "Third-Party Management",
+    "description": "The vendor’s response is a simple ‘Yes,’ but lacks detail regarding the scope, processes, and documentation of their strategy. Context A requires addressing national or regional regulations, which isn't mentioned. The SOC 2 report doesn’t provide sufficient evidence to confirm a robust strategy beyond basic change management.",
+    "source": "HECVAT",
+    "recommendation": "Request further details about the vendor’s third-party management strategy, including documented processes, risk assessments, and compliance with relevant regulations.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "Make sure you address any national or regional regulations.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 33,
+    "source_cell": "C33",
+    "requirement": "Do you have an implemented third-party management strategy?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "THRD-05",
+    "severity": "mn",
+    "title": "Third-Party Management",
+    "description": "The vendor’s response references a ‘change management policy,’ but doesn't detail how this policy specifically addresses hardware supply chain management (e.g., export licensing, equipment security). Murdoch requires a documented process covering these aspects as per Policy 1.",
+    "source": "HECVAT",
+    "recommendation": "Request further details on the change management policy and its specific application to hardware supply chain risk management, including documentation of compliance with relevant regulations.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "Policy 1: hecva t_template | Third-Party Management - Control: THRD-05 - Guidance: Make sure you address any national or regional regulations.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 34,
+    "source_cell": "C34",
+    "requirement": "Do you have a process and implemented procedures for managing your hardware supply chain (e.g., telecommunications equipment, export licensing, computing devices)?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "PARTIAL",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CONS-01",
+    "severity": "m",
+    "title": "Consulting",
+    "description": "The vendor’s response aligns with the policy requirement (Policy 1 & 2) of requiring legitimate business need for IT resource access. However, without further evidence demonstrating that a legitimate business need has been assessed and documented, it is considered partially compliant. The SOC 2 report does not provide sufficient detail to confirm this.",
+    "source": "HECVAT",
+    "recommendation": "Request additional documentation from the vendor outlining the process for determining legitimate business needs and documenting these decisions prior to granting access.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "10.5.7 All contractors, consultants, or other non-empl oyees of Murdoch University will only be given appropriate IT resource access privileges if an IT resource owner, or their designee, determines there is a legitimate business need.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 23,
+    "source_cell": "C23",
+    "requirement": "Will the consultant require access to the institution's network resources?*",
+    "vendor_response": "No",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CONS-05",
+    "severity": "mn",
+    "title": "Consulting",
+    "description": "The vendor’s response aligns with the HECVAT compliant response of ‘No’. However, Murdoch University policy (Context A) does not explicitly state a requirement regarding on-premises consulting. Therefore, while aligned with HECVAT, there is no documented policy to assess against.",
+    "source": "HECVAT",
+    "recommendation": null,
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 27,
+    "source_cell": "C27",
+    "requirement": "Will the consulting take place on-premises?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CONS-07",
+    "severity": "mn",
+    "title": "Consulting",
+    "description": "CONTEXT A states that all contractors, consultants, or other non-employees require a user account. The vendor’s response indicates they do not require one, which contradicts this policy requirement. While the SOC 2 report mentions independence and limitations of scope, it doesn't confirm compliance with Murdoch University’s policies.",
+    "source": "HECVAT",
+    "recommendation": "Request clarification from the vendor regarding their process for providing IT resources to consultants and ensure alignment with Murdoch University’s ICT Security Standard 10.5.7.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 29,
+    "source_cell": "C29",
+    "requirement": "Will the consultant require an account within the institution's domain (@*.edu)?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CONS-08",
+    "severity": "mn",
+    "title": "Consulting",
+    "description": "The vendor did not provide a response to the question regarding data transfer. Murdoch University policy (PDAT-04) requires knowledge of any institutional data shared outside the US. Without a response, it’s impossible to assess compliance.",
+    "source": "HECVAT",
+    "recommendation": "Request clarification from the vendor on their data handling practices and whether they will transfer any institutional data.",
+    "policy_alignment": "NOT_ASSESSED",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 30,
+    "source_cell": "C30",
+    "requirement": "Will any data be transferred to the consultant's possession?",
+    "vendor_response": null,
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CONS-09",
+    "severity": "mn",
+    "title": "Consulting",
+    "description": "The vendor did not provide an answer to the question regarding remote access needs. Murdoch University policy (Context A) requires a legitimate business need and prompt disabling of privileges for contractors. Without an affirmative response indicating such a need and planned limitations, this control is not met.",
+    "source": "HECVAT",
+    "recommendation": "Request clarification from the vendor regarding their remote access requirements and proposed controls to ensure compliance with Murdoch University’s policies.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": "10.5.7 All contractors, consultants, or other non-empl oyees of Murdoch University will only be given appropriate IT resource access privileges if an IT resource owner, or their designee, determines there is a legitimate business need. These privileges must be",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 31,
+    "source_cell": "C31",
+    "requirement": "Will the consultant need remote access to the institution's network or systems?",
+    "vendor_response": null,
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "APPL-05",
+    "severity": "h",
+    "title": "Application Security",
+    "description": "The vendor’s response is affirmative but lacks detail regarding the specific implementation of separation of duties. Murdoch University policy (Policy 1 and Policy 3) requires a detailed process. The SOC 2 report does not provide sufficient evidence to confirm the effectiveness of this control.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation detailing the application’s separation of duties model, including roles, responsibilities, and access controls.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: APPL-05",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 24,
+    "source_cell": "C24",
+    "requirement": "Does your application provide separation of duties between security administration, system administration, and standard user functions?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "PARTIAL",
+    "schema_version": 1
+   },
+   {
+    "control_id": "APPL-10",
+    "severity": "m",
+    "title": "Application Security",
+    "description": "The vendor’s response is a simple ‘Yes,’ but does not provide details about the process or implemented procedures. Murdoch requires specifics as outlined in Policy 1. Further investigation is needed to determine if the stated process meets Murdoch's requirements.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation of the software supply chain management process, including specific controls and implementation details.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: APPL-10 Section: Application Security Question: Do you have a process and implemented procedures for managing your software supply chain (e.g., libraries, repositories, frameworks, etc.) Guidance: Include any in-house developed or contract development.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 29,
+    "source_cell": "C29",
+    "requirement": "Do you have a process and implemented procedures for managing your software supply chain (e.g., libraries, repositories, frameworks, etc.)",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "APPL-11",
+    "severity": "mn",
+    "title": "Application Security",
+    "description": "The vendor provides evidence of training but doesn’t specify the scope or frequency. Murdoch requires mandatory annual refresher training as per PPPR-12. The SOC 2 report only mentions ‘annual refreshers’ without detail.",
+    "source": "HECVAT",
+    "recommendation": "Request further details regarding the training program, including duration, content covered, and frequency of delivery to ensure alignment with Murdoch's requirements for ongoing security awareness.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 30,
+    "source_cell": "C30",
+    "requirement": "Have your developers been trained in secure coding techniques?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "PARTIAL",
+    "schema_version": 1
+   },
+   {
+    "control_id": "APPL-12",
+    "severity": "mn",
+    "title": "Application Security",
+    "description": "The vendor’s affirmation lacks specific details regarding the secure coding techniques employed. While they state ‘yes,’ it doesn't demonstrate adherence to Murdoch University’s policy requirements (as evidenced by APPL-11 and APPL-06). Further investigation is needed to understand the scope of their secure coding practices.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation detailing the specific secure coding techniques utilized, including evidence of training for developers (as per APPL-11) and details on static code analysis/testing processes (APPL-03 & APPL-07).",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 31,
+    "source_cell": "C31",
+    "requirement": "Was your application developed using secure coding techniques?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "PARTIAL",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AAAI-04",
+    "severity": "m",
+    "title": "Access Control",
+    "description": "Vendor evidence does not corroborate the claim of password complexity enforcement. The SOC 2 report mentions system controls but doesn’t explicitly state that password complexity is enforced according to Murdoch University's policy (Policy 4). HECVAT requires a ‘Yes’ response for this control.",
+    "source": "HECVAT",
+    "recommendation": "Vendor must provide detailed evidence demonstrating implementation of password complexity requirements, aligning with Murdoch University’s Password Policy. This includes specifics on minimum length, character restrictions, and enforcement mechanisms.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Product",
+    "source_row": 23,
+    "source_cell": "C23",
+    "requirement": "Does the system have password complexity or length limitations and/or restrictions?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AAAI-11",
+    "severity": "h",
+    "title": "Access Control",
+    "description": "The vendor’s ‘Yes’ response is insufficient. Murdoch University policy (Policy 1 & Policy 3) requires a detailed explanation of log retention periods (12 months), protection mechanisms (SIEM forwarding and non-repudiation), and access controls for auditors or administrators. The vendor has not provided this information, leaving the risk assessment incomplete.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation from the vendor outlining their specific logging practices, data protection measures, and access control procedures to ensure alignment with Murdoch University’s ICT Security Standard.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Product",
+    "source_row": 30,
+    "source_cell": "C30",
+    "requirement": "Can you provide the institution documentation regarding the retention period for those logs, how logs are protected, and whether they are accessible to the customer (and if so, how)?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AAAI-14",
+    "severity": "mn",
+    "title": "Access Control",
+    "description": "Vendor evidence lacks specific details on the directory integration method. While stating ‘Yes’ to support is sufficient for HECVAT compliance, Murdoch University requires a more detailed understanding of how this integration functions and its security implications.",
+    "source": "HECVAT",
+    "recommendation": "Request further clarification from the vendor regarding the specific directory services supported (e.g., Active Directory, Azure AD) and the authentication protocols used.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Does your application support directory integration for user accounts?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Product",
+    "source_row": 33,
+    "source_cell": "C33",
+    "requirement": "Does your application support directory integration for user accounts?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "PARTIAL",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CHNG-02",
+    "severity": "m",
+    "title": "Change Management",
+    "description": "The vendor’s confirmation is insufficient as it lacks detail on the process for verifying compatibility and managing potential conflicts. Context A requires a fully implemented solution support strategy outlining version support and customer utilization.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation detailing the system's change management processes, specifically regarding third-party library support and version compatibility.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Guidance: List the current version you support and what percentage of customers are utilizing that version.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 37,
+    "source_cell": "C37",
+    "requirement": "Does the system support client customizations from one release to another?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "PARTIAL",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CHNG-05",
+    "severity": "m",
+    "title": "Change Management",
+    "description": "The vendor’s response is a simple ‘Yes,’ but CONTEXT A outlines a more detailed process including authorization, impact analysis, testing and validation. The vendor evidence does not provide sufficient detail to confirm these elements are implemented. While the vendor claims compliance, it's unclear if all aspects of Murdoch University’s policy are met.",
+    "source": "HECVAT",
+    "recommendation": "Request further clarification from the vendor regarding the specific procedures they employ for authorization, impact analysis, testing and validation. Obtain documentation demonstrating adherence to Murdoch University’s Change Management Guidelines.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "Control: CHNG-06; Section: Change Management; Question: Does your change management process verify that all required third-party libraries and dependencies are still supported with each major change?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 40,
+    "source_cell": "C40",
+    "requirement": "Does your change management process minimally include authorization, impact analysis, testing, and validation before moving changes to production?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CHNG-12",
+    "severity": "m",
+    "title": "Change Management",
+    "description": "While the vendor states they have a roadmap, no evidence was provided to corroborate this claim. Murdoch University requires documented proof of a technology roadmap for at least two years.",
+    "source": "HECVAT",
+    "recommendation": "Request and review the vendor’s technology roadmap documentation to verify its scope and timeline.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: CHNG-12, Section: Change Management, Question: Do you have a technology roadmap, for at least the next two years, for enhancements and bug fixes for the solution being assessed?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 47,
+    "source_cell": "C47",
+    "requirement": "Do you have a technology roadmap, for at least the next two years, for enhancements and bug fixes for the solution being assessed?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "PARTIAL",
+    "schema_version": 1
+   },
+   {
+    "control_id": "CHNG-16",
+    "severity": "m",
+    "title": "Change Management",
+    "description": "The vendor’s ‘Yes’ response lacks detail regarding the scope and implementation of their systems management strategy. Context A requires a detailed description including servers, appliances, cloud services, applications, and mobile devices. The SOC 2 report (Vendor Evidence 1) mentions complementary user entity controls but doesn't confirm a comprehensive strategy for Murdoch University.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation detailing the vendor’s systems management strategy, specifically outlining how it addresses servers, appliances, cloud services, applications, and mobile devices. Obtain evidence of documented processes and configurations.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 51,
+    "source_cell": "C51",
+    "requirement": "Do you have a systems management and configuration strategy that encompasses servers, appliances, cloud services, applications, and mobile devices (company and employee owned)?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DATA-11",
+    "severity": "h",
+    "title": "Data Security",
+    "description": "Vendor confirmation lacks specific details regarding the scope of ‘all’ operating system software, utilities, security software, application software, and data files. Without further clarification and evidence demonstrating comprehensive coverage, it's difficult to assess full compliance with Murdoch University’s requirements for disaster recovery.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation from the vendor outlining the specific components included in their backups, referencing relevant sections of Murdoch University’s CMDB and Data Classification Policy.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "2.13. Critical IT systems must have disaster recovery plans that are documented and regularly tested.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Product",
+    "source_row": 49,
+    "source_cell": "C49",
+    "requirement": "Do current backups include all operating system software, utilities, security software, application software, and data files necessary for recovery?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 4,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DATA-15",
+    "severity": "m",
+    "title": "Data Security",
+    "description": "The vendor’s confirmation of a media handling process is insufficient. Murdoch University policy (ICT Security Policy 1.pdf) requires a *documented* and *implemented* process that meets established business needs and regulatory requirements, including end-of-life, repurposing, and data-sanitization procedures. The vendor has not provided evidence to demonstrate this documentation or implementation.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation of the media handling process, including specific procedures for end-of-life, repurposing, and data sanitization. Obtain evidence of current implementation.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "Control: DATA-15 Section: Data Security Question: Do you have a media handling process that is documented and currently implemented that meets established business needs and regulatory requirements, including end-of-life, repurposing, and data-saniti zation procedures?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Product",
+    "source_row": 53,
+    "source_cell": "C53",
+    "requirement": "Do you have a media handling process that is documented and currently implemented that meets established business needs and regulatory requirements, including end-of-life, repurposing, and data-sanitization procedures?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DATA-18",
+    "severity": "m",
+    "title": "Data Security",
+    "description": "The vendor’s response is a simple ‘Yes’ without detailing the strategy. Murdoch University policy (Policy 1) requires a *documented and currently implemented* strategy. The vendor evidence does not provide sufficient detail to confirm compliance with this requirement.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation of the remote workstation security strategy, including specific controls employed, frequency of monitoring, and incident response procedures.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": "Control: DATA-18 Section: Data Security Question: Do you have a documented and currently implemented strategy for securing employee workstations when they work remotely (i.e., not in a trusted computing environment)?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Product",
+    "source_row": 56,
+    "source_cell": "C56",
+    "requirement": "Do you have a documented and currently implemented strategy for securing employee workstations when they work remotely (i.e., not in a trusted computing environment)?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DATA-22",
+    "severity": "m",
+    "title": "Data Security",
+    "description": "The vendor’s response is a simple ‘Yes’ without providing details about backup schedules, storage locations, or security measures. Policy 5 and 4 state that devices kept in a physical secured space not accessible by unauthorized users are exempt from this standard, but does not cover backups. The SOC 2 report mentions data encryption and regular backups but lacks specifics regarding Murdoch University's defined schedule and secure storage requirements.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation outlining the backup schedules, storage locations (including physical security), encryption methods used, and access controls for these backup copies to ensure alignment with Murdoch University’s ICT Security Standard.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "5.3 Storage devices held by Information Technology Services for deployment, transfer, repair or disposal will be recorded, securely stored",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Product",
+    "source_row": 60,
+    "source_cell": "C60",
+    "requirement": "Are involatile backup copies made according to predefined schedules and securely stored and protected?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DCTR-06",
+    "severity": "h",
+    "title": "Data Center",
+    "description": "The vendor’s ‘Yes’ response does not provide sufficient detail to confirm full compliance. Policy A states that a physical barrier *fully* encloses the space. The vendor has not demonstrated this is the case.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation from the vendor detailing the specific type of barrier used and its effectiveness in preventing unauthorized access. Obtain photographic evidence if possible.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: DCTR-06 Section: Data Center Question: Does a physical barrier fully enclose the physical space, preventing unauthorized physical contact with any of your devices?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 40,
+    "source_cell": "C40",
+    "requirement": "Does a physical barrier fully enclose the physical space, preventing unauthorized physical contact with any of your devices?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DCTR-10",
+    "severity": "h",
+    "title": "Data Center",
+    "description": "Vendor response is a simple ‘Yes’ without detail on the testing frequency or scope. Murdoch University policy (Policy 5) requires documented disaster recovery plans that are regularly tested. The vendor's response does not demonstrate sufficient evidence of regular testing.",
+    "source": "HECVAT",
+    "recommendation": "Request further details regarding the testing methodology, frequency, and scope to ensure alignment with Murdoch University’s requirements for disaster recovery planning.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "2.13. Critical IT systems must have disaster recovery plans that are documented and regularly tested.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 44,
+    "source_cell": "C44",
+    "requirement": "Are redundant power strategies tested?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DCTR-14",
+    "severity": "h",
+    "title": "Data Center",
+    "description": "Vendor does not meet Murdoch University’s policy requiring MFA for administrative accounts. This represents a significant risk as it leaves systems vulnerable to unauthorized access.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to implement MFA for all administrative accounts and provide evidence of implementation within 30 days.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 48,
+    "source_cell": "C48",
+    "requirement": "Do you require multifactor authentication for all administrative accounts in your environment?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 4,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "DCTR-15",
+    "severity": "m",
+    "title": "Data Center",
+    "description": "The vendor’s confirmation lacks specifics regarding *which* hardening tools or pre-hardened images are being utilized. Simply stating ‘yes’ does not demonstrate adherence to Murdoch University's requirement for detailed documentation and validation of the chosen solutions. Further investigation is needed.",
+    "source": "HECVAT",
+    "recommendation": "Request specific details about the cloud provider’s hardening tools and pre-hardened images employed, including evidence of their implementation and effectiveness.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Are you using your cloud provider's available hardening tools or pre-hardened images?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 49,
+    "source_cell": "C49",
+    "requirement": "Are you using your cloud provider's available hardening tools or pre-hardened images?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "FIDP-01",
+    "severity": "h",
+    "title": "Firewall & IDS/IPS",
+    "description": "CONTEXT B does not provide sufficient detail to corroborate the vendor’s claim. While they state they use a SPI firewall, it doesn't demonstrate how this aligns with Murdoch University's requirements as outlined in POLICY 1 (HECVAT_TEMPLATE | Firewall & IDS/IPS). Further investigation is needed.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation from the vendor outlining their SPI firewall implementation and its configuration to ensure alignment with Murdoch’s security policies. Specifically, request details on how it performs stateful inspection and packet filtering.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: FIDP-04",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 52,
+    "source_cell": "C52",
+    "requirement": "Are you utilizing a stateful packet inspection (SPI) firewall?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "FIDP-02",
+    "severity": "m",
+    "title": "Firewall & IDS/IPS",
+    "description": "Vendor response is a simple 'Yes' and does not provide details of the documented policy. Context A requires a documented policy, but doesn’t specify content. The vendor has not provided evidence of this policy.",
+    "source": "HECVAT",
+    "recommendation": "Request documentation of the firewall change request policy from the vendor to verify compliance with Murdoch University’s requirements.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 53,
+    "source_cell": "C53",
+    "requirement": "Do you have a documented policy for firewall change requests?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "FIDP-03",
+    "severity": "m",
+    "title": "Firewall & IDS/IPS",
+    "description": "Vendor did not provide evidence to corroborate the implementation of a network-based intrusion detection system. Murdoch University policy (FIDP-04) requires confirmation of this control.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation and evidence demonstrating the deployment and operational status of the network-based intrusion detection system.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: FIDP-04",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 54,
+    "source_cell": "C54",
+    "requirement": "Have you implemented an intrusion detection system (network-based)?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "FIDP-05",
+    "severity": "m",
+    "title": "Firewall & IDS/IPS",
+    "description": "Vendor response is ‘Yes’ but CONTEXT A requires specific details about logging implementation (retention, access for administrators/auditors). Vendor evidence does not provide sufficient detail to confirm compliance. The HECVAT compliant response is ‘Yes’, however the policy requires more than a simple affirmation.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation from the vendor detailing log retention policies, administrator/auditor access procedures, and how logs support compliance and incident response.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 56,
+    "source_cell": "C56",
+    "requirement": "Are audit logs available for all changes to the network, firewall, IDS, and IPS systems?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "FIDP-07",
+    "severity": "mn",
+    "title": "Firewall & IDS/IPS",
+    "description": "Vendor response is affirmative but lacks detail regarding implementation and monitoring as required by Policy 10 (FIDP-10). The vendor’s SOC 2 report does not provide sufficient evidence of 24x7x365 intrusion monitoring. Murdoch requires a brief summary of its implementation.",
+    "source": "HECVAT",
+    "recommendation": "Request further details from the vendor regarding their intrusion monitoring strategy and implementation, including documentation demonstrating 24/7/365 coverage.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Policy 10: In addition to stating your intrusion monitoring strategy, provide a brief summary of its implementation .",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 58,
+    "source_cell": "C58",
+    "requirement": "Have you implemented an intrusion prevention system (network-based)?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "FIDP-10",
+    "severity": "mn",
+    "title": "Firewall & IDS/IPS",
+    "description": "Vendor evidence is lacking. Context A requires a brief summary of implementation, which the vendor did not provide. While the response ‘Yes’ aligns with HECVAT's compliant response, it lacks supporting details to confirm compliance.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation detailing the intrusion monitoring strategy and its implementation from the vendor.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: FIDP-10 Section: Firewall & IDS/IPS Question: Is intrusion monitoring performed internally or by a third-party service? Guidance: In addition to stating your intrusion monitoring strategy, provide a brief summary of its implementation .",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 61,
+    "source_cell": "C61",
+    "requirement": "Is intrusion monitoring performed internally or by a third-party service?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "FIDP-11",
+    "severity": "m",
+    "title": "Firewall & IDS/IPS",
+    "description": "The vendor’s response aligns with the HECVAT compliant response (Yes). However, Context A requires a brief summary of its implementation. The vendor evidence does not provide this detail, leaving the level of assurance uncertain.",
+    "source": "HECVAT",
+    "recommendation": "Request further details on the implementation strategy for 24x7x365 intrusion monitoring from the vendor to assess the completeness of their compliance.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: FIDP-11 Section: Firewall & IDS/IPS Question: Do you monitor for intrusions on a 24 x 7 x 365 basis? Compliant Response: Yes",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 62,
+    "source_cell": "C62",
+    "requirement": "Do you monitor for intrusions on a 24 x 7 x 365 basis?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "PPPR-09",
+    "severity": "mn",
+    "title": "Policies, Processes & Procedures",
+    "description": "The vendor’s response is a simple ‘Yes,’ but lacks detail regarding *how* information security principles are designed into the product lifecycle. Context A requires demonstrating this design-in process. The SOC 2 report mentions training and procedures, but doesn't explicitly state how these relate to the lifecycle.",
+    "source": "HECVAT",
+    "recommendation": "Request further clarification from the vendor detailing their specific processes for integrating information security throughout the product lifecycle. Specifically ask for examples of how security is considered during requirements gathering, design, development, testing, and deployment.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Policies, Processes & Procedures",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 61,
+    "source_cell": "C61",
+    "requirement": "Are information security principles designed into the product lifecycle?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "PPPR-15",
+    "severity": "mn",
+    "title": "Policies, Processes & Procedures",
+    "description": "Vendor confirmation is insufficient. Context A requires a ‘Yes’ response but does not specify the nature or scope of these controls. Further investigation is needed to determine if the vendor's policies meet Murdoch University’s requirements.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed documentation outlining the vendor’s physical security controls and policies, including specific measures implemented and how they align with Murdoch University’s expectations.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Organization",
+    "source_row": 67,
+    "source_cell": "C67",
+    "requirement": "Does your organization have physical security controls and policies in place?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "HFIH-01",
+    "severity": "mn",
+    "title": "Incident Response",
+    "description": "The vendor’s response is a simple ‘Yes,’ but lacks detail regarding the plan's scope, procedures, and team composition as outlined in Murdoch University’s policy. The SOC 2 report does not provide sufficient evidence of a robust IRP.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation detailing the incident response plan, including its scope, procedures, escalation paths, and contact information for the incident response team.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 64,
+    "source_cell": "C64",
+    "requirement": "Do you have a formal incident response plan?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "VULN-01",
+    "severity": "h",
+    "title": "Vulnerability Management",
+    "description": "The vendor’s response is a simple ‘Yes,’ but CONTEXT A requires specifics about the scanning process (authenticated user account) and remediation. The SOC 2 report doesn't provide sufficient detail to confirm compliance with Murdoch University’s requirements. It only states that systems are validated after containment, which isn’t equivalent to proactive scanning prior to releases.",
+    "source": "HECVAT",
+    "recommendation": "Request further details from the vendor regarding their vulnerability scanning process, including authentication methods, remediation timelines, and evidence of patching activities.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "Control: VULN-01 Section: Vulnerability Management Question: Are your systems and applications scanned with an authenticated user account for vulnerabilities (that are remediated) prior to new releases?*",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Infrastructure",
+    "source_row": 69,
+    "source_cell": "C69",
+    "requirement": "Are your systems and applications scanned with an authenticated user account for vulnerabilities (that are remediated) prior to new releases?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "OPEM-05",
+    "severity": "m",
+    "title": "Operational & Emerging Tech",
+    "description": "The vendor’s response directly contradicts Murdoch University's policy (CONTEXT A) which requires remote actions and changes to be logged or otherwise visible. Vendor evidence does not corroborate this requirement.",
+    "source": "HECVAT",
+    "recommendation": "Vendor must provide detailed documentation demonstrating how they log and monitor remote access activities, ensuring visibility to the campus as required by Murdoch University’s policies.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": "Control: OPEM-05 Section: Operational & Emerging Tech Question: Are your remote actions and changes logged or otherwise visible to the campus? (IF YES to OPAP-06)",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 80,
+    "source_cell": "C80",
+    "requirement": "Are your remote actions and changes logged or otherwise visible to the campus? (IF YES to OPAP-06)",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "OPEM-07",
+    "severity": "mn",
+    "title": "Operational & Emerging Tech",
+    "description": "The vendor’s response contradicts Murdoch University's policy (Policy 1 & 2) which explicitly requires support for campus status monitoring via SNMPv3. The vendor’s negative response indicates a significant gap in compliance.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to provide detailed documentation outlining their monitoring capabilities and justification for not supporting SNMPv3, or identify an alternative solution that meets Murdoch University's requirements.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 82,
+    "source_cell": "C82",
+    "requirement": "Do you support campus status monitoring through SNMPv3 or other means?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "OPEM-08",
+    "severity": "mn",
+    "title": "Operational & Emerging Tech",
+    "description": "The vendor did not provide any information regarding monitoring safeguards. Murdoch University policy (Policy 1) requires a description of such safeguards. Since no relevant policy exists in Context A, it cannot be assessed.",
+    "source": "HECVAT",
+    "recommendation": null,
+    "policy_alignment": "NOT_ASSESSED",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 83,
+    "source_cell": "C83",
+    "requirement": "Describe or provide a reference to any other safeguards used to monitor for malicious activity.",
+    "vendor_response": null,
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "OPEM-10",
+    "severity": "mn",
+    "title": "Operational & Emerging Tech",
+    "description": "The vendor’s response contradicts Murdoch University’s policy (Policy 1 & 2) which explicitly states they have existing higher education customers. The SOC 2 report does not provide sufficient evidence to corroborate the vendor's claim.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to provide verifiable documentation demonstrating their lack of existing higher education customer engagements, or reconsider this vendor for Murdoch University’s needs.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Case-Specific",
+    "source_row": 85,
+    "source_cell": "C85",
+    "requirement": "Do you have existing higher education customers?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AIGN-01",
+    "severity": "m",
+    "title": "AI Governance",
+    "description": "Vendor evidence is lacking. Context A requires examples like NIST AI RMF, OWASP Top 10, RAFT, or MITRE ATLAS to demonstrate the risk model. The vendor’s ‘Yes’ response does not provide any detail about the model itself or how it aligns with these examples.",
+    "source": "HECVAT",
+    "recommendation": "Request further documentation detailing the specific AI risk model employed and its alignment with recognized frameworks like NIST AI RMF or OWASP Top 10.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Control: AIGN-01 Section: AI Governance Question: Does your solution have an AI risk model when developing or implementing your solution’s AI model?* Guidance: Examples include NIST AI RMF, OWASP Top 10, RAFT, and MITRE ATLAS.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 23,
+    "source_cell": "C23",
+    "requirement": "Does your solution have an AI risk model when developing or implementing your solution's AI model?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AIGN-03",
+    "severity": "m",
+    "title": "AI Governance",
+    "description": "Vendor provides only a ‘Yes’ response without supporting evidence or details about the training provided. Murdoch University requires documentation of responsible AI training and its frequency (Policy 1). The vendor's response does not meet this requirement.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed information regarding the responsible AI training program, including content, duration, and frequency of delivery to staff.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Guidance: Provide the responsible AI training provided to your staff and its frequency.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 25,
+    "source_cell": "C25",
+    "requirement": "Have your staff completed responsible AI training?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AIPL-02",
+    "severity": "h",
+    "title": "AI Policy",
+    "description": "CONTEXT A requires documentation and policies around measuring AI risk. Vendor response is a simple ‘Yes’ without supporting evidence or details of the measurement process. The SOC 2 report mentions a risk matrix but doesn't demonstrate how risks are identified and measured.",
+    "source": "HECVAT",
+    "recommendation": "Request further detail on the vendor’s AI risk measurement methodology, including specific tools, techniques, and metrics used. Require documentation demonstrating the risk model in place.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "Guidance: Looking for documentation and policies around measuring AI risk.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 30,
+    "source_cell": "C30",
+    "requirement": "Have you identified and measured AI risks?*",
+    "vendor_response": "Yes",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AISC-02",
+    "severity": "m",
+    "title": "AI Security",
+    "description": "The vendor’s response aligns with the HECVAT compliant response of ‘No’. However, the SOC 2 report (Vendor Evidence 1 & 2) indicates a lack of specific controls to prevent user input from influencing the AI model. The guidance in Policy 1 and 2 explicitly requires clarification on this point, which the vendor has not provided.",
+    "source": "HECVAT",
+    "recommendation": "Request further detail from the vendor regarding their data governance practices and how they mitigate potential influence from user inputs on the AI model. Specifically request documentation of any business rules or prediction limiters.",
+    "policy_alignment": "COMPLIANT",
+    "policy_clause_referenced": "Policy 1: hecva t_template | AI Security, Question: Is user input data used to influence your solution’s AI model?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 36,
+    "source_cell": "C36",
+    "requirement": "Is user input data used to influence your solution's AI model?*",
+    "vendor_response": "No",
+    "initial_likelihood": 4,
+    "initial_impact": 2,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AISC-04",
+    "severity": "mn",
+    "title": "AI Security",
+    "description": "The vendor did not provide a response to the question regarding user input validation. This directly contradicts Policy 11.1.2 and 11.1.3 within ICT Security Standard 1.pdf which mandates application-level input validation and error handling.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to detail their user input validation process, including methods for anomaly detection and malicious input rejection.",
+    "policy_alignment": "NOT_ASSESSED",
+    "policy_clause_referenced": null,
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 38,
+    "source_cell": "C38",
+    "requirement": "Please describe how you validate user inputs.",
+    "vendor_response": null,
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AISC-05",
+    "severity": "mn",
+    "title": "AI Security",
+    "description": "The vendor’s response is a simple ‘Yes,’ but lacks specifics regarding SAST and SBOM attestations as required by Policy 2. The evidence provided does not demonstrate these controls are in place or being actively monitored.",
+    "source": "HECVAT",
+    "recommendation": "Request detailed information on the vendor's SAST and SBOM processes, including documentation of recent testing results and a description of how they manage software dependencies.",
+    "policy_alignment": "PARTIAL",
+    "policy_clause_referenced": "Policy 2: hecva t_template | AI Security - Guidance: Looking for SAST (Static Application Security Testing) and SBOM (Software Bill of Materials) attestations.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 39,
+    "source_cell": "C39",
+    "requirement": "Do you plan for and mitigate supply-chain risk related to your AI features?",
+    "vendor_response": "Yes",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AIML-03",
+    "severity": "h",
+    "title": "AI/ML Data Separation",
+    "description": "The vendor’s response directly contradicts Murdoch University's policy requirement (Context A) that mandates vetting, validation, and verification of ML training data. This represents a significant risk to the integrity and reliability of the AI model.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to provide detailed documentation outlining their data validation processes for ML training data. Conduct further due diligence to assess the robustness of these processes.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": "Control: AIML-03 Section: AI/ML Data Separation Question: Is your ML training data vetted, validated, and verified before training the solution's AI model? Guidance: Looking for poli cies/procedure s about validating and verifying any data used to train the model through validation checks and employing multiple data labelers to validate the accuracy of the data labeling.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 43,
+    "source_cell": "C43",
+    "requirement": "Is your ML training data vetted, validated, and verified before training the solution's AI model?",
+    "vendor_response": "No",
+    "initial_likelihood": 4,
+    "initial_impact": 3,
+    "initial_risk_rating": "HIGH",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AIML-05",
+    "severity": "m",
+    "title": "AI/ML Data Separation",
+    "description": "The vendor’s response contradicts Murdoch University's policy (AIML-05 & AIML-01) which explicitly requires limiting access to ML training data based on a business need. Vendor evidence does not provide sufficient detail or assurance regarding this requirement.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to provide detailed documentation outlining their process for restricting access to ML training data and demonstrating compliance with Murdoch University’s policy.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": "Control: AIML-05 Section: AI/ML Data Separation Question: Have you limited access to your ML training data to only staff with an explicit business need?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 45,
+    "source_cell": "C45",
+    "requirement": "Have you limited access to your ML training data to only staff with an explicit business need?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AIML-06",
+    "severity": "mn",
+    "title": "AI/ML Data Separation",
+    "description": "The vendor’s response directly contradicts the policy guidance requiring implementation of adversarial training or other model defense mechanisms. The vendor evidence does not provide any corroborating information.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to detail their approach to mitigating potential adversarial attacks on their ML models, including specific techniques employed and testing procedures.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": "Have you implemented adversarial training or other model defense mechanisms to protect your ML-related features?",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 46,
+    "source_cell": "C46",
+    "requirement": "Have you implemented adversarial training or other model defense mechanisms to protect your ML-related features?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 2,
+    "initial_risk_rating": "MINOR",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AIML-08",
+    "severity": "m",
+    "title": "AI/ML Data Separation",
+    "description": "The vendor’s response contradicts the Murdoch University policy requiring watermarking of ML training data to aid in incident response. This represents a significant gap in data protection.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to implement and document a robust watermarking strategy for all ML training datasets, with clear procedures for managing and responding to potential breaches involving watermark identification.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": "Policy 1: hecva t_template | AI/ML Data Separation - Question: Do you watermark your ML training data? Guidance: Looking for watermarking of training data to aid in your incident response. Compliant Response: Yes",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 48,
+    "source_cell": "C48",
+    "requirement": "Do you watermark your ML training data?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AILM-06",
+    "severity": "m",
+    "title": "LLM Privileges",
+    "description": "The vendor’s response contradicts the policy guidance which explicitly requires leveraging model tuning and validation mechanisms. The SOC 2 evidence does not provide sufficient detail to corroborate this claim.",
+    "source": "HECVAT",
+    "recommendation": "Require the vendor to provide detailed documentation outlining their LLM tuning and validation processes, including specific techniques employed and results achieved.",
+    "policy_alignment": "GAP",
+    "policy_clause_referenced": "Control: AILM-06 Section: LLM Privileges Question: Do you leverage LLM model tuning or other model validation mechanisms? Guidance: Looking for fact-checking and accuracy tuning of the LLM outputs.",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "AI",
+    "source_row": 55,
+    "source_cell": "C55",
+    "requirement": "Do you leverage LLM model tuning or other model validation mechanisms?",
+    "vendor_response": "No",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   },
+   {
+    "control_id": "AILM-07",
+    "severity": "m",
+    "title": "LLM Privileges",
+    "description": "The vendor did not respond to the question regarding taint tracing or tracking of LLM plugins. This directly contradicts the policy requirement outlined in Context A (Policy 1 & 2). Without a response, it's impossible to assess compliance.",
+    "source": "HECVAT",
+    "recommendation": "Request immediate clarification and documentation from the vendor demonstrating their implementation of taint tracing and tracking for LLM plugins.",
+    "policy_alignment": "NOT_ASSESSED",
+    "policy_clause_referenced": "Control: AILM-07 Section: LLM Privileges Question: Do you perform taint tracing or tracking on all plugin content related to the LLM? Guidance: Looking for taint tracing or tracking of LLM plugins to mitigate malicious inputs tuning and prompt engineering. Compliant Response: Yes",
+    "risk_categories": [],
+    "source_workbook": "HECVAT_Filled.xlsx",
+    "source_worksheet": "Questions",
+    "source_row": 334,
+    "source_cell": "C334",
+    "requirement": "Do you perform taint tracing or tracking on all plugin content related to the LLM?",
+    "vendor_response": "0.0",
+    "initial_likelihood": 3,
+    "initial_impact": 3,
+    "initial_risk_rating": "MEDIUM",
+    "existing_controls": [],
+    "proposed_controls": [],
+    "evidence_references": [],
+    "hecvat_status": "GAP",
+    "schema_version": 1
+   }
+  ],
+  "service_name": "Acme Cloud Services"
+ },
+ "reports": {
+  "pdf": "RiskAssessment_Acme_Cloud_Services.pdf",
+  "pptx": "RiskBriefing_Acme_Cloud_Services.pptx"
+ }
+}

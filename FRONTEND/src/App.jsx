@@ -10,6 +10,7 @@ import { LoginPage } from "@/pages/LoginPage";
 import { UsersPage } from "@/pages/UsersPage";
 import { LivingField } from "@/components/LivingField";
 import { api } from "@/lib/api";
+import { DEMO_MODE } from "@/lib/demo";
 
 const PAGES = {
   upload:   UploadPage,
@@ -91,7 +92,8 @@ export default function App() {
     try {
       await api.logout();
     } finally {
-      setUser(null);
+      // the online demo has no sign-in page: "Restart demo" clears the sample run and stays in
+      if (!DEMO_MODE) setUser(null);
       setSessionId(null);
       setPage("upload");
     }
@@ -208,6 +210,21 @@ export default function App() {
           user={user}
         />
       </motion.div>
+      {DEMO_MODE && <DemoBanner />}
+    </div>
+  );
+}
+
+// fixed pill so nobody mistakes the replayed sample for a live assessment
+function DemoBanner() {
+  return (
+    <div
+      role="status"
+      className="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex justify-center px-4"
+    >
+      <div className="rounded-full border border-crimson/40 bg-surface/90 px-4 py-2 text-center text-[12px] font-semibold text-ink shadow-lg backdrop-blur">
+        Demo mode: sample results. No live AI runs here, and nothing you add is checked.
+      </div>
     </div>
   );
 }

@@ -25,6 +25,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { api, adaptSessions } from "@/lib/api";
+import { DEMO_MODE } from "@/lib/demo";
 import { Field } from "@/lib/livingField";
 
 // anything not yet finished gets grouped into its own "active" section above the past ones
@@ -114,7 +115,7 @@ export function UserMenu({ navigate, setSessionId, active, user, onLogout }) {
             <div className="min-w-0">
               <div className="truncate text-[14px] font-semibold text-white">{user?.display_name || user?.username}</div>
               <div className="mt-0.5 truncate font-mono text-[11px] uppercase tracking-[0.14em] text-ink-faint">
-                {user?.role} · local account
+                {DEMO_MODE ? "Online demo" : `${user?.role} · local account`}
               </div>
             </div>
           </div>
@@ -252,7 +253,7 @@ export function UserMenu({ navigate, setSessionId, active, user, onLogout }) {
               onSelect={onLogout}
               className="flex items-center justify-center gap-1.5 rounded-full border border-white/[0.12] px-3.5 py-2 text-[12px] font-semibold text-ink-dim cursor-pointer data-[highlighted]:bg-white/[0.06] data-[highlighted]:text-white"
             >
-              <IconLogout className="h-3.5 w-3.5" /> Sign out
+              <IconLogout className="h-3.5 w-3.5" /> {DEMO_MODE ? "Restart demo" : "Sign out"}
             </DropdownMenuItem>
           </div>
         </div>

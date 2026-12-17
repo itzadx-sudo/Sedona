@@ -20,10 +20,12 @@ import { Textarea } from "@/components/ui/textarea";
 import { PageHeader, PageShell } from "@/components/PageHeader";
 import { cn } from "@/lib/utils";
 import { api, adaptQuestions } from "@/lib/api";
+import { DEMO_MODE, DEMO_UPLOADS_OFF } from "@/lib/demo";
 import { Field } from "@/lib/livingField";
 
 // keep this short — users are staring at a spinner while this runs
-const POLL_INTERVAL = 3000;
+// the demo replays a saved run, so a faster poll lets the scan finish in about five seconds
+const POLL_INTERVAL = DEMO_MODE ? 1000 : 3000;
 
 // transport failures that say nothing about the run: 0 is our timeout, 5xx is the proxy
 const TRANSIENT_POLL_STATUSES = new Set([0, 500, 502, 503, 504]);
@@ -97,6 +99,10 @@ function EvidenceAttachments({ sessionId, compact = false }) {
 
   async function upload(kind, file) {
     if (!file) return;
+    if (DEMO_MODE) {
+      setMessage(DEMO_UPLOADS_OFF);
+      return;
+    }
     if (file.type !== "application/pdf" && !file.name.toLowerCase().endsWith(".pdf")) {
       setMessage("Evidence attachments must be PDF files.");
       return;

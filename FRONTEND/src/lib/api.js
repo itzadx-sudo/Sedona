@@ -1,6 +1,8 @@
 // the only place that talks to the API; leave VITE_API_BASE_URL unset and vite proxies to :8080
 
 import { SEV_LABELS } from "@/data/risks";
+import { DEMO_MODE } from "@/lib/demo";
+import { createDemoApi } from "@/lib/demoApi";
 
 const BASE_URL = (import.meta.env?.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
 const CSRF_COOKIE = import.meta.env?.VITE_CSRF_COOKIE ?? "sedona_csrf";
@@ -138,7 +140,7 @@ const RESULTS_TIMEOUT_MS = 45_000;
 // this one gates the whole app, so fail fast and retry rather than sit on a blank screen
 const AUTH_TIMEOUT_MS = 8_000;
 
-export const api = {
+const liveApi = {
   login: (username, password) =>
     request("/auth/login", { method: "POST", body: { username, password } }),
   signup: (username, displayName, password) =>
@@ -259,6 +261,9 @@ export const api = {
 
   health: () => request("/health"),
 };
+
+// the online demo answers every call in the browser from a saved run, so it needs no server
+export const api = DEMO_MODE ? createDemoApi(ApiError) : liveApi;
 
 // reshapes the backend's question payload into what AnalysisPage already expects
 export function adaptQuestions(resp) {
